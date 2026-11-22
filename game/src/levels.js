@@ -88,7 +88,7 @@ export const LEVELS = [
       { x: 420, y: 600, w: 110, h: 56, kind: 'crate' },
       { x: 1080, y: 600, w: 110, h: 56, kind: 'crate' },
       { x: 760, y: 560, w: 90, h: 56, kind: 'crate' },
-      { x: 700, y: 390, w: 100, h: 56, kind: 'crate' }, // hiding spot by the jewels
+      { x: 700, y: 430, w: 100, h: 56, kind: 'crate' }, // hiding spot by the jewels
     ],
     guards: [
       {
