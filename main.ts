@@ -1,18 +1,18 @@
-// main.ts — Velvet Vault's entrypoint for make.fun (Node 22, stdlib only).
+// main.ts — Velvet Vault's entrypoint for the competition (Node 22, stdlib only).
 // It hands the game in: copies game/ and screenshots/ from beside this file
-// to /output (or $MAKEFUN_OUTPUT_DIR outside the grader) and writes
-// /output/dossier.json with the vendored make.fun library's buildDossier.
+// to /output (or $entrykit_OUTPUT_DIR outside the grader) and writes
+// /output/dossier.json with the vendored the platform library's buildDossier.
 //
 // Serve the game locally with `node serve.ts`, then open http://localhost:8080.
-// Check the hand-in with: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Check the hand-in with: mkdir -p out && entrykit_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildDossier } from './vendor/makefun-game.ts';
+import { buildDossier } from './vendor/entry-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
-const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const out = process.env.entrykit_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });

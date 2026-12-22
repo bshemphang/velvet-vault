@@ -1,10 +1,6 @@
 # Velvet Vault
 
-[![make.fun](https://make.fun/badge/best-heist-game-20261122-0559.svg)](https://make.fun/bounty/best-heist-game-20261122-0559)
-[![rank](https://make.fun/badge/best-heist-game-20261122-0559/bshemphang/velvet-vault/rank.svg)](https://make.fun/bounty/best-heist-game-20261122-0559)
-[![reward](https://make.fun/badge/best-heist-game-20261122-0559/bshemphang/velvet-vault/reward.svg)](https://make.fun/bounty/best-heist-game-20261122-0559)
-
-An original stealth heist game, built for the [make.fun best heist game bounty](https://make.fun/bounty/best-heist-game-20261122-0559). One quiet thief, three rooms, three fortunes.
+An original stealth heist game, built for the competition best heist game bounty. One quiet thief, three rooms, three fortunes.
 
 ## The game
 
@@ -57,7 +53,7 @@ Vanilla JavaScript canvas, no library. Each source file has one clear job:
 - `game/src/input.js` — keyboard and mouse state
 - `game/src/util.js` — geometry helpers (sightlines, cones, collision)
 
-`main.ts` at the repository root hands the game in for make.fun: it copies `game/` and `screenshots/` to `/output` and writes `/output/dossier.json` with `buildDossier` from `vendor/makefun-game.ts`.
+`main.ts` at the repository root hands the game in for the competition: it copies `game/` and `screenshots/` to `/output` and writes `/output/dossier.json` with `buildDossier` from `vendor/entry-game.ts`.
 
 ## License
 
